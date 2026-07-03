@@ -1,0 +1,199 @@
+{
+  "cookies": [
+    {
+      "name": "ASP.NET_SessionId",
+      "value": "leesykjvktuyyxfg12kwcgpt",
+      "domain": "my.acculynx.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "codeVerifier",
+      "value": "6-E4aY2BCMw65_6FM-QnnFhzBka71CXGrkr8h638J0U",
+      "domain": "my.acculynx.com",
+      "path": "/",
+      "expires": 1783121253.169536,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "TMP5TKXZHUABR26S",
+      "value": "6-E4aY2BCMw65_6FM-QnnFhzBka71CXGrkr8h638J0U",
+      "domain": "my.acculynx.com",
+      "path": "/",
+      "expires": 1783121253.169875,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.565565637.1783120675",
+      "domain": ".acculynx.com",
+      "path": "/",
+      "expires": 1817680689.726165,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "deviceThumbprint",
+      "value": "f102ee97dc0b278fbb939c5f6470f387",
+      "domain": "my.acculynx.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": ".AspNetCore.Cookies",
+      "value": "CfDJ8HuVp53Q7QdKgygsVbXSvDqxy7u0xcaU8Yf0xvlxSL4PMufgpbkILLp99z7Ha85TxkUilpnN2ugPUERvrW9ZCDO1zgLiLNBuliWJBOHsfc3ke9VlRSuxd9DZf3bwU6g2-KPqO-_m58amky-tUF8vlZrZbrJ8OC9GB4K2rSprEVRhD7GT0lsPgWESzyVUNOPHQyPcoVyFlWiFgjfEoZNXBl7_rHkDSBM6lBXpw3PuZmSl6wHM7n3Arxhr95QZejnQiBbaqt0movbjCg1H49cZBLDGoAaMCYxF9zF3hQ6wRjm8OgTu8fay6t9q_U_YdvVWFg",
+      "domain": "identity.acculynx.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": ".AccuLynx.Identity.Session",
+      "value": "CfDJ8HuVp53Q7QdKgygsVbXSvDrymL%2Fycsyfx%2Ban4mknNEQXr5vtEbI2%2FjgJCH99dl4Ab3PoGRC1qgHFY%2Fzp%2BdDbAQnFhWGNipEBCBPPSqIHZco%2FmXtt8aFCjtz8QpTlB3SCGRjFQs6Ua2rmnwDtwx7EGh%2Fm7encEsyyBpx2TKQmK6xV",
+      "domain": "identity.acculynx.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": ".ASPXAUTH",
+      "value": "BDB255DB1088C47F3FAC9CF36A2DEC5A486EB7D7C975C06E8D312FEA870E63BF77AD5BDA4F013D59F1DD9AA851D9284C2388F49CA2BF1DEDB310B7D731AC592892852A588B59ACEDAFDF04297ACCD99BDDF9A3452999D96438F38904E2E8C224910BC8409C63582E14F7026C4262215AE76B0632",
+      "domain": "my.acculynx.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_66DD677ZCG",
+      "value": "GS2.1.s1783120675$o1$g1$t1783120689$j46$l0$h0",
+      "domain": ".acculynx.com",
+      "path": "/",
+      "expires": 1817680689.730017,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AWSALBCORS",
+      "value": "HTibk8ZqCUpOND+WAQyItEOyFwnhl9qpYQJWGs7dUvHiAN8iTSt3qe4YCvwRP9bau6Lz2/OMCj2PbmbWY8fviYgXB2l4TVzud7v28bSOrQinqVtCQaOKQFP4TSMo",
+      "domain": "widget-mediator.zopim.com",
+      "path": "/",
+      "expires": 1783725491.286586,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__zlcmid",
+      "value": "1YLodHbaMRNmJZB",
+      "domain": ".acculynx.com",
+      "path": "/",
+      "expires": 1814656691,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_dd_s",
+      "value": "rum=0&expire=1783121590581",
+      "domain": "my.acculynx.com",
+      "path": "/",
+      "expires": 1783121596,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Strict"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://my.acculynx.com",
+      "localStorage": [
+        {
+          "name": "showSidebar",
+          "value": "false"
+        },
+        {
+          "name": "_pendo_accountId.2fa6b78e-3cd1-4118-6af2-4cef2c42eed4",
+          "value": "{\"ttl\":1791760694384,\"value\":\"18994\"}"
+        },
+        {
+          "name": "ZD-zE_oauth",
+          "value": "{\"id\":\"9276d03261837b6b0b3fd89991dd7e8c2bc3f092\",\"token\":\"eyJraWQiOiI0NzEzMTc0ODMwNTY3NyIsInR5cCI6ImF0K2p3dCIsImFsZyI6IkVkRFNBIn0.eyJleHAiOjE3ODMxMjc4OTF9.c2y6qxA5OrGa5fdxS3ObjyrnrTSaKldBsF84sSlm6ABDxMv6n-zzwAjNjL_baEWH8QFwTZezgdTrh3Sfu_S9CA\",\"expiry\":1783127891,\"createdAt\":1783120691,\"webToken\":\"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODMxMjA2ODUsImp0aSI6ImU3NWIyY2RiLTA0MmYtNGJjZC05Y2FjLWEwMTNhZWNiMDI3MSIsImVtYWlsIjoiam9zZUB4cm9vZmluZ2FuZHNvbGFyLmNvbSIsIm5hbWUiOiJKb3NlIERlIExhIFRvcnJlIn0.zF7GUkt2XWzIfilJBgVJ9Rdqs4R6K2nQM8hwyk86rpc\"}"
+        },
+        {
+          "name": "apc_user_id",
+          "value": "9d6dd362-4955-4a95-af06-896fa4fe86c3"
+        },
+        {
+          "name": "_pendo_utm.2fa6b78e-3cd1-4118-6af2-4cef2c42eed4",
+          "value": "{\"referrer\":\"my.acculynx.com\"}"
+        },
+        {
+          "name": "apc_group_id",
+          "value": "6ef98e1b-63d5-4c59-b003-b8494f0c7c51"
+        },
+        {
+          "name": "ZD-suid",
+          "value": "{\"id\":\"6915db41144449348704ecd6e11fbf04\",\"expiry\":1783121590544,\"tabs\":{\"count\":1,\"expiry\":0}}"
+        },
+        {
+          "name": "ably-transport-preference",
+          "value": "{\"value\":\"web_socket\"}"
+        },
+        {
+          "name": "ZD-store",
+          "value": "{\"activeEmbed\":\"answerBot\",\"widgetShown\":false,\"is_chatting\":false}"
+        },
+        {
+          "name": "apc_session",
+          "value": "{\"id\":\"7d3a4ced-0fda-4487-b540-b4ae4c97f0fb\",\"timestamp\":1783120690569,\"duration\":1800000,\"lastEventTimestamp\":1783120689811}"
+        },
+        {
+          "name": "ZD-buid",
+          "value": "59dbbabeb1a94e50b2e3574c11f89fb6"
+        },
+        {
+          "name": "_pendo_guides_blocked.2fa6b78e-3cd1-4118-6af2-4cef2c42eed4",
+          "value": "{\"ttl\":1783135095075,\"value\":\"0\"}"
+        },
+        {
+          "name": "_pendo_visitorId.2fa6b78e-3cd1-4118-6af2-4cef2c42eed4",
+          "value": "{\"ttl\":1791760694383,\"value\":\"9d6dd362-4955-4a95-af06-896fa4fe86c3\"}"
+        },
+        {
+          "name": "_pendo_sessionId.2fa6b78e-3cd1-4118-6af2-4cef2c42eed4",
+          "value": "{\"sessionId\":\"QBYJFSxGuzzEOBxa\",\"timestamp\":1783120694394}"
+        },
+        {
+          "name": "apc_local_id",
+          "value": "d04f6cd6-a8a5-40e8-8330-252f2b0e0c94"
+        },
+        {
+          "name": "_pendo_meta.2fa6b78e-3cd1-4118-6af2-4cef2c42eed4",
+          "value": "{\"ttl\":1791760694387,\"value\":1228284466}"
+        },
+        {
+          "name": "__zlcstore",
+          "value": "{\"RddsCPV7Qpapyt9Vdt62uHBovsa4OjJ1\":{\"web_sdk_last_host\":\"widget-mediator.zopim.com\",\"timestamp\":1783120691673,\"account_status\":\"offline\"}}"
+        }
+      ]
+    }
+  ]
+}
